@@ -1,0 +1,203 @@
+module Base
+{
+    craftRecipe MakeGuitarStandWood
+    {
+        timedAction = Making,
+        time = 150,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        xpAward = Woodwork:10,
+        inputs
+        {
+            item 1 tags[base:saw;base:crudesaw] mode:keep flags[MayDegradeLight;Prop1],
+            item 2 [Base.WoodenStick2],
+            item 2 [Base.Glue;Base.Woodglue],
+        }
+        outputs
+        {
+            item 1 Base.GuitarStandWood,
+        }
+    }
+
+    craftRecipe MakeGuitarStandMetal
+    {
+        timedAction = Welding,
+        time = 150,
+        category = InstrumentDisplays,
+        Tags = InHandCraft;Welding,
+        xpAward = MetalWelding:10,
+        inputs
+        {
+            item 2 [Base.IronBar;Base.MetalBar;Base.SteelBar],
+            item 2 [Base.BlowTorch] flags[DontRecordInput],
+            item 2 [Base.WeldingRods] flags[DontRecordInput],
+            item 1 tags[base:weldingmask] mode:keep,
+        }
+        outputs
+        {
+            item 1 Base.GuitarStandMetal,
+        }
+    }
+
+    craftRecipe MakeGuitarRackWood
+    {
+        timedAction = Making,
+        time = 250,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:1,
+        xpAward = Woodwork:20,
+        inputs
+        {
+            item 1 tags[base:saw;base:crudesaw] mode:keep flags[MayDegradeLight;Prop1],
+            item 1 tags[base:drillwood;base:drillmetal;base:drillwoodpoor] mode:keep flags[MayDegradeLight],
+            item 4 [Base.WoodenStick2],
+            item 4 [Base.Glue;Base.Woodglue],
+        }
+        outputs
+        {
+            item 1 Base.GuitarRackWood,
+        }
+    }
+
+    craftRecipe MakeGuitarRackMetal
+    {
+        timedAction = Welding,
+        time = 250,
+        category = InstrumentDisplays,
+        Tags = InHandCraft;Welding,
+        SkillRequired = MetalWelding:1,
+        xpAward = MetalWelding:20,
+        inputs
+        {
+            item 4 [Base.IronBar;Base.MetalBar;Base.SteelBar],
+            item 4 [Base.BlowTorch] flags[DontRecordInput],
+            item 4 [Base.WeldingRods] flags[DontRecordInput],
+            item 1 tags[base:weldingmask] mode:keep,
+        }
+        outputs
+        {
+            item 1 Base.GuitarRackMetal,
+        }
+    }
+
+    craftRecipe MakeGuitarWallHook
+    {
+        timedAction = Making,
+        time = 100,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        xpAward = Woodwork:10,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+            item 1 [Base.LargeHook],
+            item 1 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.GuitarWallHook,
+        }
+    }
+
+    craftRecipe MakeGuitarWallRack
+    {
+        timedAction = Making,
+        time = 200,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:1,
+        xpAward = Woodwork:20,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+            item 1 [Base.Plank],
+            item 4 [Base.LargeHook],
+            item 4 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.GuitarWallRack,
+        }
+    }
+
+    craftRecipe MakeInstrumentCabinetLight
+    {
+        timedAction = Making,
+        time = 400,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:5,
+        xpAward = Woodwork:50,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeLight],
+            item 8 [Base.Plank],
+            item 8 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.InstrumentCabinetLight,
+        }
+    }
+
+    craftRecipe MakeInstrumentCabinetMedium
+    {
+        timedAction = Making,
+        time = 400,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:5,
+        xpAward = Woodwork:50,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeLight],
+            item 8 [Base.Plank],
+            item 8 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.InstrumentCabinetMedium,
+        }
+    }
+
+    craftRecipe MakeInstrumentCabinetWhite
+    {
+        timedAction = Making,
+        time = 400,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:5,
+        xpAward = Woodwork:50,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeLight],
+            item 8 [Base.Plank],
+            item 8 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.InstrumentCabinetWhite,
+        }
+    }
+
+    craftRecipe MakeInstrumentCabinetBlack
+    {
+        timedAction = Making,
+        time = 400,
+        category = InstrumentDisplays,
+        Tags = AnySurfaceCraft;Carpentry,
+        SkillRequired = Woodwork:5,
+        xpAward = Woodwork:50,
+        inputs
+        {
+            item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeLight],
+            item 8 [Base.Plank],
+            item 8 [Base.Nails],
+        }
+        outputs
+        {
+            item 1 Base.InstrumentCabinetBlack,
+        }
+    }
+}

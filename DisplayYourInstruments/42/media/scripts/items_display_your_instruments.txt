@@ -1,0 +1,102 @@
+module Base
+{
+    item GuitarStandWood
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_01_0,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarStandWood,
+        Weight = 10,
+    }
+
+    item GuitarStandMetal
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_01_18,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarStandMetal,
+        Weight = 10,
+    }
+
+    item GuitarRackWood
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_02_0,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarRackWood,
+        Weight = 20,
+    }
+
+    item GuitarRackMetal
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_02_2,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarRackMetal,
+        Weight = 20,
+    }
+
+    item GuitarWallHook
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_03_0,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarWallHook,
+        Weight = 3,
+    }
+
+    item GuitarWallRack
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_03_2,
+        WorldStaticModel = Flatpack,
+        Icon = GuitarWallRack,
+        Weight = 10,
+    }
+
+    item InstrumentCabinetLight
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_05_0,
+        WorldStaticModel = Flatpack,
+        Icon = InstrumentCabinetLight,
+        Weight = 40,
+    }
+
+    item InstrumentCabinetMedium
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_05_4,
+        WorldStaticModel = Flatpack,
+        Icon = InstrumentCabinetMedium,
+        Weight = 40,
+    }
+
+    item InstrumentCabinetWhite
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_05_8,
+        WorldStaticModel = Flatpack,
+        Icon = InstrumentCabinetWhite,
+        Weight = 40,
+    }
+
+    item InstrumentCabinetBlack
+    {
+        DisplayCategory = Furniture,
+        ItemType = base:moveable,
+        WorldObjectSprite = display_your_instruments_05_12,
+        WorldStaticModel = Flatpack,
+        Icon = InstrumentCabinetBlack,
+        Weight = 40,
+    }
+}

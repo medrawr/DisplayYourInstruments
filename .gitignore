@@ -1,0 +1,3 @@
+# Release zips are attached to GitHub Releases, not committed
+dist/
+*.log
