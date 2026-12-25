@@ -1,18 +1,17 @@
 version=1
+id=3861482919
 title=Display Your Instruments
 description=[h1]Display Your Instruments[/h1]
 description=
-description=Are you a hoarder in Zomboid but frustrated that you have no easy way to display your growing instrument collection? Maybe instruments weren't even on your radar until the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3403870858]Lifestyle mod[/url] and now you can't get enough.
+description=Are you a hoarder in Zomboid but frustrated that you have no easy way to display your growing instrument collection? Maybe instruments weren't even on your radar until the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3403870858]Lifestyle[/url] mod and now you can't get enough.
 description=
-description=Or are you tired of 3D placing your instruments one by one only for them to forget where they were later. Do you play on a public server with item placement limits?
+description=Or are you tired of 3D placing your instruments one by one only for them to fall off the wall later. Do you play on a public server with item placement limits?
 description=
 description=Well now you can fix all of those problems!
 description=
 description=With Display Your Instruments you are given the ability to craft 5 new displays! Each type of display has special qualities and also doubles as a container to store any extra instruments. Cut down on the world clutter and create the music room of your dreams.
 description=
 description=This mod does not require the Lifestyle mod, but the ability to play your collection is definitely more fun. I will try to keep this mod up to date with any future additions to Lifestyle.
-description=
-description=[b]Build 42 only.[/b]
 description=
 description=[h2]Five New Craftable Displays[/h2]
 description=Locate these displays in the new craft menu section called "Instrument Displays".
@@ -78,10 +77,12 @@ description=This mod has been tested personally on a solo world, a local hosted 
 description=
 description=I generally do not recommend removing mid save unless you first empty all displays and remove them. You will lose access to all displays when you uninstall the mod because it will make all displays invisible. It will not delete your items, but you can't get to them anymore. To correct this if you've already uninstalled the mod, reinstall the mod, and remove any remaining displays. It does not REQUIRE this to be removed, but it is cleanest to do so.
 description=
-description=Custom guitars shown are from my other mod rawrGuitars (coming soon).
+description=Custom guitars shown are from my other mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861481745]rawrGuitars[/url] .
 description=
 description=*** This has worked well for me so far, but it has not been thoroughly tested by others. Please report any issues you find, thanks! ***
 description=
+description=
+description=Workshop ID: 3861482919
 description=Mod ID: DisplayYourInstruments
-tags=
-visibility=private
+tags=Build 42;Items;Multiplayer;Silly/Fun
+visibility=public
